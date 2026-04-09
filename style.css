@@ -1,0 +1,25 @@
+body{
+margin:0;
+padding:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#141E30,#243B55);
+font-family:Arial;
+}
+
+.clock-container{
+background:rgba(255,255,255,0.1);
+padding:40px 60px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+}
+
+#clock{
+font-size:70px;
+color:#00ffcc;
+letter-spacing:4px;
+text-shadow:0 0 10px #075041,0 0 20px #00ffcc;
+}
